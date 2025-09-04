@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beginner’s Digital Marketing Starter Kit</title>
+  <meta name="description" content="A free, simple starter kit for beginners: 5-step plan, ad copy tips, and a mini ROI calculator." />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Beginner’s Digital Marketing Starter Kit" />
+  <meta property="og:description" content="5-step plan, ad copy templates, and a tiny ROI calculator to start your first campaign." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://NadeenMk.github.io/YOUR-REPO/" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230ea5e9'/%3E%3Cpath d='M18 35l8 8 20-22' fill='none' stroke='white' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Beginner’s Digital Marketing Starter Kit",
+    "description": "Free checklist, ad copy templates, and a mini ROI calculator for first-time advertisers.",
+    "url": "https://NadeenMk.github.io/YOUR-REPO/"
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f172a; --muted:#94a3b8; --text:#e2e8f0; --accent:#0ea5e9; --accent2:#22c55e; --border:#1f2a44;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;background:linear-gradient(180deg,#0b1220,#0b1220 60%,#0a0f1a);color:var(--text)}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,18,32,.8);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--border);z-index:50}
+    nav{display:flex;gap:18px;align-items:center;justify-content:space-between}
+    .nav-links a{padding:10px 12px;border-radius:12px}
+    .nav-links a:hover{background:#0f172a}
+    .btn{display:inline-block;background:var(--accent);color:#001018;font-weight:700;padding:12px 18px;border-radius:14px;box-shadow:0 6px 18px rgba(14,165,233,.35)}
+    .btn:hover{filter:brightness(1.05)}
+    .btn-outline{background:transparent;color:var(--text);border:1px solid var(--border)}
+    .grid{display:grid;gap:18px}
+    .hero{padding:56px 0}
+    .hero h1{font-size:clamp(28px,4.2vw,48px);line-height:1.1;margin:0 0 12px}
+    .hero p{color:var(--muted);font-size:clamp(16px,2.2vw,18px);max-width:65ch}
+    .hero .cta{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:linear-gradient(180deg,#0f172a,#0e1527);border:1px solid var(--border);border-radius:18px;padding:18px}
+    .card h3{margin:0 0 10px}
+    .kpi{display:flex;gap:12px;align-items:center}
+    .kpi .dot{width:12px;height:12px;border-radius:50%}
+    .kpi small{color:var(--muted)}
+    section{padding:24px 0}
+    h2{font-size:clamp(22px,3.2vw,32px);margin:0 0 12px}
+    ul{margin:0;padding-left:18px}
+    .list-tight li{margin:6px 0}
+    .two-col{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    .calc{display:grid;grid-template-columns:1fr;gap:14px}
+    .calc label{display:grid;gap:6px;font-weight:600}
+    .calc input,.calc select{
+      background:#0b1326;color:var(--text);border:1px solid var(--border);
+      border-radius:12px;padding:10px 12px;outline:none
+    }
+    .results{display:grid;gap:10px}
+    .result{display:flex;justify-content:space-between;background:#0c1429;border:1px dashed var(--border);border-radius:12px;padding:10px 12px}
+    .examples code{background:#0b1326;border:1px solid var(--border);padding:10px 12px;border-radius:12px;display:block;white-space:pre-wrap}
+    .faq details{background:#0f172a;border:1px solid var(--border);border-radius:14px;padding:12px}
+    .faq summary{cursor:pointer;font-weight:700}
+    footer{border-top:1px solid var(--border);color:var(--muted);padding:32px 0;margin-top:24px}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:#0b1326;border:1px solid var(--border);padding:6px 10px;border-radius:999px}
+    .flex{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="flex">
+          <div class="badge" aria-label="Site brand">
+            <!-- simple inline logo -->
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 16l5 5 11-13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <strong>Starter Kit</strong>
+          </div>
+          <span class="badge">No signup • Free</span>
+        </div>
+        <div class="nav-links">
+          <a href="#plan">Plan</a>
+          <a href="#calculator">Calculator</a>
+          <a href="#examples">Ad Examples</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="grid two-col">
+          <div>
+            <h1>Kick-start your first Google Ads campaign</h1>
+            <p>Follow a simple 5-step plan, use ready-to-copy ad templates, and estimate results with the mini ROI calculator — all in one page, free and beginner-friendly.</p>
+            <div class="cta">
+              <a class="btn" href="#plan">See the 5-Step Plan</a>
+              <a class="btn btn-outline" href="#calculator" aria-label="Jump to ROI calculator">Try the Calculator</a>
+            </div>
+            <div class="flex" style="margin-top:14px">
+              <div class="kpi"><span class="dot" style="background:var(--accent)"></span><small>Beginner ready</small></div>
+              <div class="kpi"><span class="dot" style="background:var(--accent2)"></span><small>No signup</small></div>
+            </div>
+          </div>
+          <div class="card" role="img" aria-label="Illustration: steps towards launching ads">
+            <h3 style="margin-top:0">What you’ll get</h3>
+            <ul class="list-tight">
+              <li>✅ A clear starting plan</li>
+              <li>✍️ Copy-paste ad templates</li>
+              <li>🧮 Mini ROI calculator</li>
+              <li>🔍 Beginner keyword ideas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan">
+      <div class="container">
+        <h2>Simple 5-Step Plan</h2>
+        <div class="grid two-col">
+          <div class="card">
+            <h3>1) Define your goal</h3>
+            <p class="muted">Choose one: more website visits, calls, or form leads. Keep it focused.</p>
+          </div>
+          <div class="card">
+            <h3>2) Find starter keywords</h3>
+            <p class="muted">Combine your product + intent words (buy, price, near me, best, compare).</p>
+          </div>
+          <div class="card">
+            <h3>3) Write the ad</h3>
+            <p class="muted">Use the examples below. Match keywords in your headlines.</p>
+          </div>
+          <div class="card">
+            <h3>4) Build a clean page</h3>
+            <p class="muted">Single message, one clear CTA, fast load (this page is a model).</p>
+          </div>
+          <div class="card">
+            <h3>5) Set budget & measure</h3>
+            <p class="muted">Start small, then use the calculator to estimate clicks & leads.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" aria-labelledby="calc-title">
+      <div class
